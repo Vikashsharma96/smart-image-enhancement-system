@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.env
+.env.*
+!.env.example
+output/*
+!output/.gitkeep
+.DS_Store
+Thumbs.db
